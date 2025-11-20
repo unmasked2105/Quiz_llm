@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-generativeai
+playwright
+pandas
+requests
+beautifulsoup4
+python-multipart
+httpx
